@@ -6,7 +6,6 @@ builder.Services.AddSession(options =>
 {
     options.IdleTimeout = TimeSpan.FromMinutes(10); // Session süresi
     options.Cookie.HttpOnly = true;                // Güvenlik
-    options.Cookie.IsEssential = true;
 });
 
 var app = builder.Build();
