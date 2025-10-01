@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<h2>Hoş geldin, @ViewBag.Username!</h2>
+
+<p>Oturum tabanlı kimlik doğrulamasını kullanarak başarıyla oturum açtınız.</p>
+
+<form method="post" asp-controller="Account" asp-action="Logout">
+    <button type="submit">Logout</button>
+</form>
